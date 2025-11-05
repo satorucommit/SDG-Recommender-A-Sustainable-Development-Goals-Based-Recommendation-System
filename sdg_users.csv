@@ -1,0 +1,51 @@
+user_id,age_group,location,occupation,interests,registration_date
+1,46-55,Suburban,NGO,Healthcare|Poverty|Environment,2023-07-01
+2,56+,Suburban,Researcher,Climate|Poverty,2023-08-22
+3,46-55,Urban,Educator,Healthcare|Environment|Climate,2023-06-10
+4,56+,Rural,Student,Sustainability|Poverty|Social Justice,2023-05-23
+5,46-55,Urban,NGO,Healthcare|Poverty|Innovation,2023-12-26
+6,26-35,Rural,Business,Healthcare|Sustainability,2023-12-13
+7,36-45,Rural,NGO,Environment|Innovation,2023-06-14
+8,46-55,Suburban,NGO,Innovation|Education|Climate,2023-12-10
+9,36-45,Rural,Professional,Social Justice|Innovation|Environment|Education,2023-06-25
+10,56+,Urban,NGO,Climate|Sustainability|Gender Equality|Education,2023-10-05
+11,46-55,Rural,Activist,Healthcare|Poverty|Education,2023-12-07
+12,18-25,Suburban,Business,Education|Healthcare|Poverty|Innovation,2023-11-27
+13,26-35,Urban,Student,Sustainability|Healthcare|Environment,2023-02-17
+14,36-45,Rural,Activist,Innovation|Poverty,2023-01-04
+15,26-35,Suburban,Activist,Healthcare|Innovation|Sustainability,2023-12-26
+16,18-25,Suburban,NGO,Innovation|Climate|Gender Equality|Social Justice,2023-08-12
+17,18-25,Urban,Student,Education|Sustainability,2023-11-22
+18,56+,Urban,Student,Sustainability|Climate|Gender Equality|Innovation,2023-02-26
+19,56+,Urban,Activist,Innovation|Climate|Sustainability,2023-03-04
+20,36-45,Urban,Business,Healthcare|Innovation|Sustainability|Gender Equality,2023-01-13
+21,56+,Rural,NGO,Sustainability|Education|Climate|Innovation,2023-09-23
+22,18-25,Urban,Business,Healthcare|Social Justice,2023-01-18
+23,46-55,Suburban,Student,Healthcare|Poverty,2023-11-06
+24,18-25,Rural,Researcher,Education|Social Justice,2023-09-10
+25,36-45,Rural,Professional,Environment|Poverty|Healthcare,2023-01-17
+26,36-45,Rural,Educator,Healthcare|Sustainability|Gender Equality,2023-06-17
+27,36-45,Rural,Educator,Poverty|Education|Gender Equality|Environment,2023-04-02
+28,26-35,Urban,Researcher,Healthcare|Poverty,2023-10-12
+29,36-45,Urban,Business,Innovation|Education|Climate|Healthcare,2023-05-13
+30,26-35,Suburban,Activist,Climate|Innovation,2023-12-05
+31,56+,Urban,Student,Climate|Poverty|Gender Equality|Healthcare,2023-10-22
+32,56+,Rural,Professional,Healthcare|Gender Equality|Innovation,2023-07-13
+33,18-25,Rural,Professional,Climate|Education,2023-09-04
+34,56+,Suburban,Student,Education|Gender Equality|Healthcare,2023-05-05
+35,26-35,Suburban,Student,Innovation|Poverty,2023-07-04
+36,18-25,Urban,Educator,Climate|Sustainability|Environment|Social Justice,2023-06-23
+37,56+,Suburban,Educator,Education|Environment|Social Justice,2023-06-25
+38,46-55,Urban,Researcher,Social Justice|Innovation|Poverty|Climate,2023-03-09
+39,18-25,Rural,Educator,Healthcare|Social Justice|Education|Poverty,2023-10-24
+40,36-45,Urban,Business,Gender Equality|Poverty|Social Justice|Climate,2023-07-23
+41,46-55,Urban,Activist,Sustainability|Climate|Healthcare,2023-07-17
+42,26-35,Suburban,Business,Climate|Innovation,2023-06-28
+43,18-25,Rural,Student,Poverty|Education,2023-03-19
+44,18-25,Urban,Business,Social Justice|Sustainability|Innovation,2023-01-14
+45,56+,Rural,Professional,Sustainability|Education|Poverty,2023-01-20
+46,26-35,Rural,Student,Innovation|Gender Equality|Education|Sustainability,2023-11-27
+47,56+,Rural,Educator,Sustainability|Healthcare,2023-11-25
+48,56+,Urban,Professional,Gender Equality|Healthcare,2023-09-12
+49,18-25,Suburban,Activist,Healthcare|Gender Equality|Environment,2023-06-22
+50,26-35,Rural,NGO,Climate|Social Justice,2023-08-10
